@@ -39,6 +39,12 @@ current_json="$(az rest \
     --url "https://management.azure.com${DCR_ID}?api-version=${DCR_API_VERSION}" \
     --output json)"
 
+dcr_name="${DCR_ID##*/}"
+backup_timestamp="$(date -u +%Y%m%dT%H%M%SZ)"
+backup_file="$SCRIPT_DIR/dcr_${dcr_name}_${backup_timestamp}.json"
+printf '%s\n' "$current_json" > "$backup_file"
+echo "Current DCR backed up to: $backup_file"
+
 payload="$(jq --compact-output \
     --arg workspace_id "$WORKSPACE_ID" \
     --argjson current "$current_json" \
@@ -67,7 +73,7 @@ if jq -e '.. | strings | select(test("\\{\\{.+\\}\\}"))' <<<"$payload" >/dev/nul
     exit 1
 fi
 
-echo "Updating Microsoft-Sentinel-SAPLogServ-DCR-79d7055b-44f..."
+echo "Updating ${DCR_ID}..."
 az rest \
     --method put \
     --url "https://management.azure.com${DCR_ID}?api-version=${DCR_API_VERSION}" \
