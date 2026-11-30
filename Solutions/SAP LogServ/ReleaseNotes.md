@@ -1,5 +1,6 @@
 | **Version** | **Date Modified (DD-MM-YYYY)** | **Change History**                          |
 |-------------|--------------------------------|---------------------------------------------|
+| 3.0.6       | 30-11-2026                     | Updated Data Connector CSPM compliance routing and SAPOrca_CL schema to retain match updated data schema. |
 | 3.0.5       | 20-07-2026                     | Routes SAP LogServ standard logs to Microsoft standard and ASIM tables, updates HANA detections to use Syslog, and improves connector coverage and fallback handling. |
 | 3.0.4       |  11-08-2025                    | Connector UI updates |
 | 3.0.3       |  17-07-2025                    | Observability Workbook added |
