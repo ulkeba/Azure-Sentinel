@@ -13,19 +13,7 @@
                     "type": "datetime"
                 },
                 {
-                    "name": "ECS_BP_ID",
-                    "type": "string"
-                },
-                {
-                    "name": "ECS_Required",
-                    "type": "string"
-                },
-                {
-                    "name": "Notes",
-                    "type": "string"
-                },
-                {
-                    "name": "export_time",
+                    "name": "scan_time",
                     "type": "datetime"
                 },
                 {
@@ -37,10 +25,6 @@
                     "type": "string"
                 },
                 {
-                    "name": "asset_state",
-                    "type": "string"
-                },
-                {
                     "name": "asset_type_string",
                     "type": "string"
                 },
@@ -49,7 +33,27 @@
                     "type": "string"
                 },
                 {
-                    "name": "asset_vendor_id",
+                    "name": "asset_first_seen",
+                    "type": "datetime"
+                },
+                {
+                    "name": "asset_updated_time",
+                    "type": "datetime"
+                },
+                {
+                    "name": "asset_ui_unique_field",
+                    "type": "string"
+                },
+                {
+                    "name": "asset_risk_level",
+                    "type": "string"
+                },
+                {
+                    "name": "asset_new_category",
+                    "type": "string"
+                },
+                {
+                    "name": "asset_orca_score",
                     "type": "string"
                 },
                 {
@@ -61,19 +65,11 @@
                     "type": "string"
                 },
                 {
-                    "name": "compliance_alert_id",
-                    "type": "string"
-                },
-                {
                     "name": "compliance_category",
                     "type": "string"
                 },
                 {
                     "name": "compliance_control_description",
-                    "type": "string"
-                },
-                {
-                    "name": "compliance_description",
                     "type": "string"
                 },
                 {
@@ -93,23 +89,7 @@
                     "type": "string"
                 },
                 {
-                    "name": "compliance_policy",
-                    "type": "string"
-                },
-                {
-                    "name": "compliance_priority",
-                    "type": "string"
-                },
-                {
                     "name": "compliance_result",
-                    "type": "string"
-                },
-                {
-                    "name": "compliance_result_updated",
-                    "type": "string"
-                },
-                {
-                    "name": "compliance_rule_id",
                     "type": "string"
                 },
                 {
@@ -117,72 +97,8 @@
                     "type": "string"
                 },
                 {
-                    "name": "compliance_securitydomain",
-                    "type": "string"
-                },
-                {
-                    "name": "compliance_sub_category",
-                    "type": "string"
-                },
-                {
-                    "name": "compliance_sub_section_id",
-                    "type": "string"
-                },
-                {
-                    "name": "compliance_sub_sub_category",
-                    "type": "string"
-                },
-                {
-                    "name": "compliance_sub_sub_section_id",
-                    "type": "string"
-                },
-                {
-                    "name": "compliance_sub_sub_sub_section_id",
-                    "type": "string"
-                },
-                {
-                    "name": "etl_lastupdate_ts",
-                    "type": "datetime"
-                },
-                {
-                    "name": "file_timestamp",
-                    "type": "datetime"
-                },
-                {
-                    "name": "filepath",
-                    "type": "string"
-                },
-                {
-                    "name": "id",
-                    "type": "string"
-                },
-                {
-                    "name": "priv_full_scan_time",
-                    "type": "datetime"
-                },
-                {
-                    "name": "recommendation",
-                    "type": "string"
-                },
-                {
                     "name": "region",
                     "type": "string"
-                },
-                {
-                    "name": "result",
-                    "type": "string"
-                },
-                {
-                    "name": "rule_id",
-                    "type": "string"
-                },
-                {
-                    "name": "source_location_tag",
-                    "type": "string"
-                },
-                {
-                    "name": "state",
-                    "type": "dynamic"
                 },
                 {
                     "name": "subscription_id",
