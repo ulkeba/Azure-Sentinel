@@ -125,7 +125,7 @@
             "type": "string"
           },
           {
-            "name": "compliance_ecssecurity_category",
+            "name": "compliance_ecs_security_category",
             "type": "string"
           },
           {
@@ -303,7 +303,7 @@
         "destinations": [
           "clv2ws1"
         ],
-        "transformKql": "source\n| where clz_dir == \"cspm\" and clz_subdir == \"cspm_compliance\"\n| extend scan_time = todatetime(scan_time)\n| extend TimeGenerated = scan_time\n| extend asset_first_seen = todatetime(asset_first_seen)\n| extend asset_updated_time = todatetime(asset_updated_time)\n| project TimeGenerated, scan_time, account_name, asset_name, asset_type_string, asset_unique_id, asset_first_seen, asset_updated_time, asset_ui_unique_field, asset_risk_level, asset_new_category, asset_orca_score, clz_dir, clz_subdir, compliance_category, compliance_control_description, compliance_ecs_cloud_vendors, compliance_ecs_policy, compliance_ecssecurity_category, compliance_id, compliance_result, compliance_section_id, region, subscription_id",
+        "transformKql": "source\n| where clz_dir == \"cspm\" and clz_subdir == \"cspm_compliance\"\n| extend scan_time = todatetime(scan_time)\n| extend TimeGenerated = scan_time\n| extend asset_first_seen = todatetime(asset_first_seen)\n| extend asset_updated_time = todatetime(asset_updated_time)\n| project TimeGenerated, scan_time, account_name, asset_name, asset_type_string, asset_unique_id, asset_first_seen, asset_updated_time, asset_ui_unique_field, asset_risk_level, asset_new_category, asset_orca_score, clz_dir, clz_subdir, compliance_category, compliance_control_description, compliance_ecs_cloud_vendors, compliance_ecs_policy, compliance_ecs_security_category, compliance_id, compliance_result, compliance_section_id, region, subscription_id",
         "outputStream": "Custom-SAPOrca_CL"
       },
       {
