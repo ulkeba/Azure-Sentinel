@@ -81,7 +81,7 @@
                     "type": "string"
                 },
                 {
-                    "name": "compliance_ecssecurity_category",
+                    "name": "compliance_ecs_security_category",
                     "type": "string"
                 },
                 {
